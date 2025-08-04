@@ -1,0 +1,7 @@
+CNN/data/*
+CNN/**/*.mp4
+CNN/data/
+CNN/**/*.mp4
+__pycache__/
+*.tar.gz
+*.zip
